@@ -1,0 +1,16 @@
+{
+  "name": "astra-os-frontend",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build"
+  },
+  "dependencies": {
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "vite": "^6.1.0",
+    "qrcode.react": "^4.2.0",
+    "html5-qrcode": "^2.3.8"
+  }
+}

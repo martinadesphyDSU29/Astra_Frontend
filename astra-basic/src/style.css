@@ -1,0 +1,35 @@
+/* Basic text and spacing for the whole website. */
+* { box-sizing: border-box; }
+body { font-family: Arial, sans-serif; color: black; background: white; margin: 0; }
+header { padding: 15px; border-bottom: 1px solid gray; background: #eeeeee; }
+main { padding: 15px; max-width: 950px; margin: auto; }
+h1 { font-size: 24px; }
+/* Keep the buttons and boxes simple for now. */
+button, input, select { font: inherit; padding: 6px; margin: 4px; }
+button { cursor: pointer; }
+nav { border-bottom: 1px solid gray; padding-bottom: 10px; }
+nav button.active { background: #dddddd; font-weight: bold; }
+article { border: 1px solid #aaa; padding: 12px; margin: 12px 0; }
+.login { max-width: 400px; margin: 30px auto; }
+form { max-width: 500px; margin: 12px 0; }
+label { display: block; margin: 8px 0; }
+label input, label select { display: block; width: 100%; margin-left: 0; }
+.stats { display: flex; flex-wrap: wrap; gap: 8px; }
+.stats article { min-width: 100px; }
+.stats strong { display: block; }
+.status { margin-left: 12px; font-weight: bold; }
+.notice { border: 1px solid gray; padding: 8px; }
+.manifest { display: flex; gap: 12px; padding: 10px 0; border-top: 1px solid gray; break-inside: avoid; }
+.token { overflow-wrap: anywhere; }
+.proof { max-width: 100%; }
+/* Make sure the page still fits on a phone. */
+@media (max-width: 600px) {
+  main { padding: 10px; }
+  .manifest { flex-direction: column; }
+  input, select { max-width: 100%; }
+}
+/* Hide the extra buttons when printing the manifest. */
+@media print {
+  header, nav, button, input, label, .notice { display: none; }
+  article { border: 0; }
+}
